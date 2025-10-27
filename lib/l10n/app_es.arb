@@ -1,0 +1,151 @@
+{
+  "@@locale": "es",
+    "title": "ShopSphere",
+    "@title": {
+        "description": "The title of the application"
+    },
+    "searchProducts": "Buscar productos...",
+    "@searchProducts": {
+        "description": "Hint text for the product search bar"
+    },
+    "listen": "Escuchar",
+    "@listen": {
+        "description": "Tooltip for the listen button"
+    },
+    "speechNotAvailable": "Voz no disponible",
+    "@speechNotAvailable": {
+        "description": "Tooltip for the listen button when speech is not available"
+    },
+    "add": "agregar",
+    "@add": {
+        "description": "Keyword to add an item by voice"
+    },
+    "iNeed": "necesito",
+    "@iNeed": {
+        "description": "Keyword to add an item by voice"
+    },
+    "iWantToBuy": "quiero comprar",
+    "@iWantToBuy": {
+        "description": "Keyword to add an item by voice"
+    },
+    "browseProducts": "Explorar Productos",
+    "@browseProducts": {
+        "description": "Label for the browse products button"
+    },
+    "products": "Productos",
+    "@products": {
+        "description": "Title for the products screen"
+    },
+    "productAdded": "Producto {productName} añadido al carrito",
+    "@productAdded": {
+        "description": "Mensaje que se muestra cuando un producto se añade al carrito",
+        "placeholders": {
+            "productName": {
+                "type": "String"
+            }
+        }
+    }
+    ,
+    "appTitle": "Shop Sphere",
+    "@appTitle": {
+        "description": "The title of the application"
+    },
+    "home": "Inicio",
+    "@home": {
+        "description": "Label for the home screen"
+    },
+    "search": "Buscar",
+    "@search": {
+        "description": "Label for search action"
+    },
+    "categories": "Categorías",
+    "@categories": {
+        "description": "Header for the categories section"
+    },
+    "seeAll": "Ver todo",
+    "@seeAll": {
+        "description": "Button to see all items in a list"
+    },
+    "productDetails": "Detalles del Producto",
+    "@productDetails": {
+        "description": "Title for the product details screen"
+    },
+    "addToCart": "Añadir al carrito",
+    "@addToCart": {
+        "description": "Button to add a product to the shopping cart"
+    },
+    "removeFromCart": "Quitar del carrito",
+    "@removeFromCart": {
+        "description": "Button to remove a product from the shopping cart"
+    },
+    "cart": "Carrito",
+    "@cart": {
+        "description": "Title for the shopping cart screen"
+    },
+    "cartIsEmpty": "Tu carrito está vacío",
+    "@cartIsEmpty": {
+        "description": "Message shown when the shopping cart has no items"
+    },
+    "total": "Total",
+    "@total": {
+        "description": "Label for the total price in the cart"
+    },
+    "checkout": "Pagar",
+    "@checkout": {
+        "description": "Button to proceed to checkout"
+    },
+    "confirmOrder": "Confirmar Pedido",
+    "@confirmOrder": {
+        "description": "Button to confirm an order"
+    },
+    "shoppingList": "Lista de Compras",
+    "@shoppingList": {
+        "description": "Title for the shopping list screen"
+    },
+    "addItem": "Añadir Artículo",
+    "@addItem": {
+        "description": "Button or action to add an item to the list"
+    },
+    "removeItem": "Quitar Artículo",
+    "@removeItem": {
+        "description": "Button or action to remove an item from the list"
+    },
+    "itemPurchased": "Comprado",
+    "@itemPurchased": {
+        "description": "Status label for a purchased item"
+    },
+    "noItems": "No hay artículos en tu lista de compras",
+    "@noItems": {
+        "description": "Message shown when the shopping list is empty"
+    },
+    "voiceCommands": "Comandos de Voz",
+    "@voiceCommands": {
+        "description": "Title for the voice commands help section"
+    },
+    "speakNow": "Habla ahora",
+    "@speakNow": {
+        "description": "Instruction to the user to start speaking"
+    },
+    "listening": "Escuchando...",
+    "@listening": {
+        "description": "Status text shown when the app is listening for voice input"
+    },
+    "voiceAddExample": "Di: Añadir leche",
+    "@voiceAddExample": {
+        "description": "Example usage for adding an item via voice"
+    },
+    "voiceRemoveExample": "Di: Quitar huevos",
+    "@voiceRemoveExample": {
+        "description": "Example usage for removing an item via voice"
+    },
+    "productRemoved": "Producto {productName} quitado del carrito",
+    "@productRemoved": {
+        "description": "Shown when a product is removed from the cart",
+        "placeholders": {
+            "productName": {
+                "type": "String",
+                "example": "Huevos"
+            }
+        }
+    }
+}

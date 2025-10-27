@@ -1,0 +1,146 @@
+{
+  "@@locale": "en",
+  "appTitle": "Shop Sphere",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  "searchProducts": "Search products...",
+  "@searchProducts": {
+    "description": "Hint text for the product search bar"
+  },
+  "listen": "Listen",
+  "@listen": {
+    "description": "Tooltip for the listen button"
+  },
+  "speechNotAvailable": "Speech not available",
+  "@speechNotAvailable": {
+    "description": "Tooltip for the listen button when speech is not available"
+  },
+  "add": "add",
+  "@add": {
+    "description": "Keyword to add an item by voice"
+  },
+  "iNeed": "i need",
+  "@iNeed": {
+    "description": "Keyword to add an item by voice"
+  },
+  "iWantToBuy": "i want to buy",
+  "@iWantToBuy": {
+    "description": "Keyword to add an item by voice"
+  },
+  "browseProducts": "Browse Products",
+  "@browseProducts": {
+    "description": "Label for the browse products button"
+  },
+  "products": "Products",
+  "@products": {
+    "description": "Title for the products screen"
+  },
+  "productAdded": "Product {productName} added to cart",
+  "@productAdded": {
+    "description": "Message shown when a product is added to the cart",
+    "placeholders": {
+      "productName": {
+        "type": "String"
+      }
+    }
+  },
+  "home": "Home",
+  "@home": {
+    "description": "Label for the home screen"
+  },
+  "search": "Search",
+  "@search": {
+    "description": "Label for search action"
+  },
+  "categories": "Categories",
+  "@categories": {
+    "description": "Header for the categories section"
+  },
+  "seeAll": "See All",
+  "@seeAll": {
+    "description": "Button to see all items in a list"
+  },
+  "productDetails": "Product Details",
+  "@productDetails": {
+    "description": "Title for the product details screen"
+  },
+  "addToCart": "Add to Cart",
+  "@addToCart": {
+    "description": "Button to add a product to the shopping cart"
+  },
+  "removeFromCart": "Remove from Cart",
+  "@removeFromCart": {
+    "description": "Button to remove a product from the shopping cart"
+  },
+  "cart": "Cart",
+  "@cart": {
+    "description": "Title for the shopping cart screen"
+  },
+  "cartIsEmpty": "Your cart is empty",
+  "@cartIsEmpty": {
+    "description": "Message shown when the shopping cart has no items"
+  },
+  "total": "Total",
+  "@total": {
+    "description": "Label for the total price in the cart"
+  },
+  "checkout": "Checkout",
+  "@checkout": {
+    "description": "Button to proceed to checkout"
+  },
+  "confirmOrder": "Confirm Order",
+  "@confirmOrder": {
+    "description": "Button to confirm an order"
+  },
+  "shoppingList": "Shopping List",
+  "@shoppingList": {
+    "description": "Title for the shopping list screen"
+  },
+  "addItem": "Add Item",
+  "@addItem": {
+    "description": "Button or action to add an item to the list"
+  },
+  "removeItem": "Remove Item",
+  "@removeItem": {
+    "description": "Button or action to remove an item from the list"
+  },
+  "itemPurchased": "Purchased",
+  "@itemPurchased": {
+    "description": "Status label for a purchased item"
+  },
+  "noItems": "No items in your shopping list",
+  "@noItems": {
+    "description": "Message shown when the shopping list is empty"
+  },
+  "voiceCommands": "Voice Commands",
+  "@voiceCommands": {
+    "description": "Title for the voice commands help section"
+  },
+  "speakNow": "Speak Now",
+  "@speakNow": {
+    "description": "Instruction to the user to start speaking"
+  },
+  "listening": "Listening...",
+  "@listening": {
+    "description": "Status text shown when the app is listening for voice input"
+  },
+  "voiceAddExample": "Say: Add milk",
+  "@voiceAddExample": {
+    "description": "Example usage for adding an item via voice"
+  },
+  "voiceRemoveExample": "Say: Remove eggs",
+  "@voiceRemoveExample": {
+    "description": "Example usage for removing an item via voice"
+  },
+  "productRemoved": "Product {productName} removed from cart",
+  "@productRemoved": {
+    "description": "Shown when a product is removed from the cart",
+    "placeholders": {
+      "productName": {
+        "type": "String",
+        "example": "Eggs"
+      }
+    }
+  }
+}
